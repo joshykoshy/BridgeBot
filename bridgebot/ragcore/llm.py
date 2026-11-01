@@ -88,7 +88,9 @@ def _client(name: str):
         return anthropic.Anthropic()
     import openai
     if name == "gemini":
-        return openai.OpenAI(api_key=os.getenv("GEMINI_API_KEY"), base_url=GEMINI_BASE_URL)
+        # Timeout so a stalled request falls back offline instead of hanging the demo.
+        return openai.OpenAI(api_key=os.getenv("GEMINI_API_KEY"), base_url=GEMINI_BASE_URL,
+                             timeout=45, max_retries=1)
     return openai.OpenAI()
 
 
