@@ -1,5 +1,7 @@
 ﻿# BridgeBot v2: cultural intelligence for global teams
 
+![BridgeBot: cultural advice with a source for every claim](docs/cover.png)
+
 > Cited, respectful guidance for people working across cultures (business trips, hosting
 > international guests, relocation), plus a one-page briefing before a cross-cultural meeting
 > that a human reviews before it is shared.
