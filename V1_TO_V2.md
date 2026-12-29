@@ -1,7 +1,7 @@
 # BridgeBot v1 → v2: the fix checklist
 
-v1 is the hackathon build (`master` branch: one `app.py`, ~100 lines). Every row below
-exists in code on the `v2` branch and has a test. Run the tests with
+v1 is the hackathon build (commit `dd6f9fd`: one `app.py`, ~100 lines). Every row below
+exists in the code now and has a test. Run the tests with
 `.venv\Scripts\python -m pytest -q`; the slow ones load the real index and models.
 
 | # | v1 problem | Why it mattered | v2 fix | File(s) | Test |

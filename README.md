@@ -2,12 +2,14 @@
 
 ![BridgeBot: cultural advice with a source for every claim](docs/cover.png)
 
-> Cited, respectful guidance for people working across cultures (business trips, hosting
-> international guests, relocation), plus a one-page briefing before a cross-cultural meeting
-> that a human reviews before it is shared.
+What do you bring as a gift in Japan, and when is a bad week for a meeting in Riyadh? BridgeBot
+answers questions like these and gives a source for every claim. It can also write a one-page
+briefing before a meeting, which a person reviews before it is shared.
 
-🥉 v1 won **3rd place at the UOWD Tech Club AI Hackathon** (November 2024). v2 rebuilds it as
-a production-style RAG system and agent. The v1 code is on the `master` branch, and
+I built v1 with [Mayank Tadepalli](https://github.com/mayankt411) and teammates, and it won **3rd place at the UOWD Tech Club
+AI Hackathon** (November 2024). Mayank wrote the v1 code. For v2 I rebuilt it as a full retrieval system
+with an agent, tests and measured results. The v1 code is at commit
+[`dd6f9fd`](https://github.com/joshykoshy/BridgeBot/tree/dd6f9fd), and
 [V1_TO_V2.md](V1_TO_V2.md) lists every fix with its file and test.
 
 ## What it does
@@ -133,7 +135,7 @@ Rexetive (`backend/ragcore/`). It's shared code, not a dependency: no cross-repo
 
 ## Known issues
 
-- Python 3.11 was requested but isn't installed on the build machine; everything was built and tested on 3.10.11. All dependencies support 3.11.
+- I built and tested everything on Python 3.10.11. The dependencies also support 3.11.
 - All measured results above are offline. With an API key, the LLM rewrite, answer generation and LLM judge run instead, but no keyed eval run has been recorded yet.
 - Offline briefings are extractive: grounded and cited, but some bullets are only loosely on-topic.
 - Wikipedia's API rate-limits bulk fetches; `build_corpus.py` backs off and retries, and a full rebuild takes a few minutes.

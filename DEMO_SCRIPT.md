@@ -1,11 +1,13 @@
-# BridgeBot v2: 5-minute demo script
+# BridgeBot v2: 5-minute demo
 
-**Before the interview:** run `run_demo.bat` once (it builds anything missing). Open
+This is the walkthrough I use to show BridgeBot. You can follow it on your own machine.
+
+**Setup:** run `run_demo.bat` once (it builds anything missing). Open
 http://localhost:7860, and keep http://localhost:8000/docs in a second tab. Note the badge at
 the top: `Offline` or `openai: gpt-4o / gpt-4o-mini`. Clear old state if you want a clean
 demo: delete `data\state.db` and `data\cache.db` (they are recreated).
 
-| Time | Do | Say |
+| Time | Do | What I explain |
 |---|---|---|
 | 0:00 | Show the header and badge. | "BridgeBot helps people working across cultures. v1 was a hackathon RAG bot whose only source turned out to be a JavaScript page that returned one sentence. v2 is a production-style pipeline plus an agent." |
 | 0:30 | **Ask:** "How should I greet my host in Japan?" Open **How this answer was built**. | "Input guard, then semantic cache miss, then BM25 and dense in parallel, fused with RRF, reranked by a cross-encoder. Here are the scores and latencies per stage. Every claim cites a numbered source." Click a source to show the passage and URL. |
